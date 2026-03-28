@@ -103,7 +103,7 @@ uvicorn app.main:app --reload
 ```
 http://localhost:8000/docs
 ```
-
+"C:\Users\Sunlight\Pictures\Screenshots\Screenshot (7).png"
 ---
 
 ## 🎨 Frontend Setup (Next.js)
@@ -131,7 +131,7 @@ npm run dev
 ```
 http://localhost:3000
 ```
-
+"C:\Users\Sunlight\Pictures\Screenshots\Screenshot (8).png"
 ---
 
 ## 🔗 API Endpoints
