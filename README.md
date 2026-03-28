@@ -103,8 +103,9 @@ uvicorn app.main:app --reload
 ```
 http://localhost:8000/docs
 ```
-"C:\Users\Sunlight\Pictures\Screenshots\Screenshot (7).png"
+<img width="1920" height="1080" alt="Screenshot (7)" src="https://github.com/user-attachments/assets/86aaa7cd-d5e7-476b-895b-6a2dc37b40d5" />
 ---
+
 
 ## 🎨 Frontend Setup (Next.js)
 
@@ -131,8 +132,9 @@ npm run dev
 ```
 http://localhost:3000
 ```
-"C:\Users\Sunlight\Pictures\Screenshots\Screenshot (8).png"
+<img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/d36e6897-2c97-4508-a74e-82beb6001bb9" />
 ---
+
 
 ## 🔗 API Endpoints
 
